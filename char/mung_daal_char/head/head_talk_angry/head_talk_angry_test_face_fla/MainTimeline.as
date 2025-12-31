@@ -1,0 +1,16 @@
+package head_talk_angry_test_face_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class MainTimeline extends MovieClip
+   {
+      
+      public var theChar:MovieClip;
+      
+      public function MainTimeline()
+      {
+         super();
+      }
+   }
+}
+
